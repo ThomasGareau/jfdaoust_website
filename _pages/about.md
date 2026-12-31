@@ -38,7 +38,7 @@ In 2026-2027, I will hold a Fulbright Distinguished Visiting Professorship at Ya
 
 My research interests include comparative political behaviour, public opinion, Canadian politics and causal inference. 
 
-I have published more than 60 peer-reviewed research, including work in the Journal of Politics, Public Opinion Quarterly, and [*Election and Satisfaction with Democracy*](https://www.cambridge.org/core/elements/abs/elections-and-satisfaction-with-democracy/BFB87CAFF449D9BF89D116C298F9ED33) (Cambridge University Press, 2023) published at Cambridge University Press.
+I have published more than 60 peer-reviewed research, including work in the Journal of Politics, Public Opinion Quarterly, and [*Election and Satisfaction with Democracy*](https://www.cambridge.org/core/elements/abs/elections-and-satisfaction-with-democracy/BFB87CAFF449D9BF89D116C298F9ED33) published at Cambridge University Press.
 
 My [Google Scholar](https://scholar.google.ca/citations?user=d7040KUAAAAJ&hl=en) page might provide a better update (or not). 
 
